@@ -1,7 +1,7 @@
 Welcome to the jejudo wiki!
 1. 팀소개
 
-멋쟁이 사자처럼 '제주도' 팀
+멋쟁이 사자처럼 '제주도' 팀 <br>
 [김재원](mailto:hello@jaewon.dev) [남진민](#) [이승주](#) [홍여진](#) 
 
 2. 프로젝트 소개
